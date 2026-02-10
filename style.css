@@ -1,0 +1,638 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    background-color: #e4dbd6;
+    box-sizing: border-box;
+}
+
+#rect {
+    background-color: #d3bfba;
+    position: absolute;
+    width: 370px;
+    height: 300px;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+#circ {
+    background-color: #d3bfba;
+    position: absolute;
+    width: 370px;
+    height: 370px;
+    border-radius: 50%;
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+img {
+    position: absolute;
+    width: 440px;
+    top: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+h4 {
+    margin-left: 50px;
+    margin-top: 30px;
+    font-size: 26px;
+    color: #5e524c;
+    font-family: 'Satisfy', cursive;
+}
+
+.contact {
+    position: absolute;
+    right: 200px;
+    top: 25px;
+    display: flex;
+    gap: 20px;
+}
+
+#ord {
+    background-color: #ac7d60;
+    color: white;
+    text-align: center;
+    box-sizing: border-box;
+    padding: 8px;
+    font-size: 18px;
+    width: 110px;
+    height: 35px;
+    border-radius: 50px;
+}
+
+h3 {
+    z-index: 100;
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 26px;
+    color: #5e524c;
+    font-family: 'Satisfy', cursive;
+}
+
+.flavour {
+    position: absolute;
+    bottom: 30px;
+    display: flex;
+    gap: 30px;
+    box-sizing: border-box;
+    width: 500px;
+    height: 300px;
+}
+
+.flavour .box3 {
+    position: relative;
+    top: 250px;
+    left: 30px;
+    width: 50px;
+    background-color: transparent;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.flavour .box1 {
+    position: relative;
+    top: 240px;
+    left: 30px;
+    width: 70px;
+    background-color: transparent;
+    height: 70px;
+    border-radius: 50%;
+}
+
+.flavour .box2 {
+    position: relative;
+    top: 240px;
+    left: 30px;
+    width: 70px;
+    background-color: transparent;
+    height: 70px;
+    border-radius: 50%;
+}
+
+.box1 {
+    background-image: url(img/hotcoffee.png);
+    background-size: contain;
+}
+
+.box2 {
+    background-image: url(img/icelatte.png);
+    background-size: contain;
+}
+
+.box3 {
+    background-image: url(img/matcha.png);
+    background-size: cover;
+}
+
+.intro {
+    position: absolute;
+    top: 150px;
+    left: 50px;
+    width: 350px;
+}
+
+.intro h1 {
+    font-family: 'Satisfy', cursive;
+    font-size: 44px;
+    color: #5e524c;
+}
+
+.intro p {
+    color: #5e524c;
+}
+
+.intro .ord2 {
+    background-color: #ac7d60;
+    color: white;
+    text-align: center;
+    box-sizing: border-box;
+    padding: 8px;
+    font-size: 18px;
+    width: 110px;
+    height: 35px;
+}
+
+.right {
+    position: absolute;
+    right: 50px;
+    width: 500px;
+    height: 500px;
+    box-sizing: border-box;
+}
+
+.right div {
+    box-sizing: border-box;
+    position: relative;
+    background-color: #ddc7bc;
+    width: 250px;
+    height: 60px;
+    border-radius: 50px;
+    color: black;
+    font-size: 21px;
+    font-family: 'Satisfy', cursive;
+    padding-top: 13px;
+    padding-left: 80px;
+}
+
+.right .matcha {
+    margin-top: 120px;
+    margin-left: 200px;
+}
+
+#matchaimg {
+    position: absolute;
+    top: 128px;
+    right: 245px;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-image: url(img/matcha.png);
+    background-size: cover;
+}
+
+.right .hot {
+    margin-top: 40px;
+    margin-left: 200px;
+}
+
+#hotimg {
+    position: absolute;
+    top: 220px;
+    right: 240px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-image: url(img/hotcoffee.png);
+    background-size: cover;
+}
+
+.right .ice {
+    margin-top: 40px;
+    margin-left: 200px;
+}
+
+#iceimg {
+    position: absolute;
+    top: 320px;
+    right: 240px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-image: url(img/icelatte.png);
+    background-size: cover;
+}
+
+#bean1, #bean2, #bean3, #bean4 {
+    position: absolute;
+    width: 60px;
+}
+
+#bean1 {
+    top: 130px;
+    left: 480px;
+}
+
+#bean2 {
+    top: 200px;
+    left: 800px;
+}
+
+#bean3 {
+    top: 300px;
+    left: 830px;
+}
+
+#bean4 {
+    top: 450px;
+    left: 500px;
+}
+
+#user {
+    position: absolute;
+    top: 43px;
+    right: 60px;
+}
+
+#glass {
+    position: absolute;
+    top: 43px;
+    right: 130px;
+}
+
+.page2 {
+    position: absolute;
+    width: 100%;
+    top: 600px;
+    background-color: #e4dbd6;
+    height: 600px;
+}
+
+.page2 h2 {
+    font-family: 'Satisfy', cursive;
+    font-size: 36px;
+    color: #5e524c;
+    position: absolute;
+    top: 50px;
+    left: 50px;
+}
+
+.page2 p {
+    font-size: 24px;
+    color: #5e524c;
+    position: absolute;
+    top: 200px;
+    left: 50px;
+    width: 500px;
+}
+
+.page2 #rec {
+    background-color: #d3bfba;
+    position: absolute;
+    width: 450px;
+    height: 60px;
+    top: 75px;
+    left: 0;
+}
+
+.page2 #circle {
+    background-color: #d3bfba;
+    position: absolute;
+    width: 80px;
+    height: 60px;
+    top: 75px;
+    left: 400px;
+    border-radius: 80px;
+}
+
+.page2 .backcir {
+    background-color: #d3bfba;
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    top: 120px;
+    right: 120px;
+    border-radius: 50%;
+}
+
+.page2 #es2 {
+    position: relative;
+    z-index: 999;
+    top: -130px;
+    width: 400px;
+    left: 950px;
+}
+
+.page2 #water {
+    position: absolute;
+    z-index: 998;
+    top: -110px;
+    width: 550px;
+    left: 700px;
+    transform: rotate(25deg);
+}
+
+.page3 {
+    position: absolute;
+    width: 100%;
+    height: 600px;
+    top: 1200px;
+    background-color: #e4dbd6;
+}
+
+.page3 #img4 {
+    position: absolute;
+    left: 200px;
+    top: 120px;
+    width: 500px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.page3 .dvm #circle2 {
+    position: absolute;
+    top: 150px;
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background-color: #d3bfba;
+    left: 130px;
+    text-align: center;
+    color: white;
+    font-size: 24px;
+    box-sizing: border-box;
+    padding-top: 28px;
+}
+
+.page3 .dvm p {
+    position: absolute;
+    top: 270px;
+    width: 300px;   
+    left: 60px;
+    font-size: 20px;
+    color: black;
+}
+
+.page3 .dvd #circle3 {
+    position: absolute;
+    top: 150px;
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background-color: #d3bfba;
+    right: 150px;
+    text-align: center;
+    color: white;
+    font-size: 24px;
+    box-sizing: border-box;
+    padding-top: 28px;
+}
+
+.page3 .dvd p {
+    position: absolute;
+    top: 270px;
+    width: 300px;   
+    right: 70px;
+    font-size: 20px;
+    color: black;
+    text-align: right;
+}
+
+.page3 .muiten {
+    position: absolute;
+}
+
+.page3 .muiten #muiten1 {
+    position: absolute;
+    transform: rotate(15deg) scaleX(-1);
+    left: 270px;
+    width: 250px;
+    top: 130px;
+}
+
+.page3 .muiten #muiten2 {
+    position: absolute;
+    transform: rotate(165deg) scaleX(-1) scaleY(-1);
+    left: 730px;
+    width: 250px;
+    top: 130px;
+}
+
+.page3 h2 {
+    font-family: 'Satisfy', cursive;
+    font-size: 46px;
+    color: #5e524c;
+    position: absolute;
+    top: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.page4 {
+    position: absolute;
+    top: 1800px;
+    width: 100%;
+    height: 600px;
+    background-color: #e4dbd6;
+}
+
+.page4 h4 {
+    font-family: sans-serif;
+}
+
+.page4 .buoc1, .buoc2, .buoc3, .buoc4 {
+    position: absolute;
+}
+
+.page4 .buoc1 #b1 {
+    position: absolute;
+    top: 80px;
+    left: 100px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-image: url(img/b1.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.page4 .buoc1 h4 {
+    position: absolute;
+    color: black;
+    font-size: 30px;
+    width: 200px;
+    top: 80px;
+    left: 180px;
+}
+
+.page4 .buoc1 p {
+    position: absolute;
+    color: #5e524c;
+    font-size: 22px;
+    width: 250px;
+    top: 150px;
+    left: 220px;
+}
+
+.page4 .buoc2 #b2 {
+    position: absolute;
+    top: 80px;
+    left: 700px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-image: url(img/b2.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.page4 .buoc2 h4 {
+    position: absolute;
+    color: black;
+    font-size: 30px;
+    width: 300px;
+    top: 80px;
+    left: 780px;
+}
+
+.page4 .buoc2 p {
+    position: absolute;
+    color: #5e524c;
+    font-size: 22px;
+    width: 250px;
+    top: 150px;
+    left: 820px;
+
+}
+
+.page4 .buoc3 #b3 {
+    position: absolute;
+    top: 350px;
+    left: 100px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-image: url(img/b3.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.page4 .buoc3 h4 {
+    position: absolute;
+    color: black;
+    font-size: 30px;
+    width: 300px;
+    top: 350px;
+    left: 170px;
+}
+
+.page4 .buoc3 p {
+    position: absolute;
+    color: #5e524c;
+    font-size: 22px;
+    width: 250px;
+    top: 420px;
+    left: 220px;
+}
+
+.page4 .buoc4 #b4 {
+    position: absolute;
+    top: 350px;
+    left: 700px;
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background-image: url(img/b4.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.page4 .buoc4 h4 {
+    position: absolute;
+    color: black;
+    font-size: 30px;
+    width: 300px;
+    top: 350px;
+    left: 790px;
+}
+
+.page4 .buoc4 p {
+    position: absolute;
+    color: #5e524c;
+    font-size: 22px;
+    width: 250px;
+    top: 420px;
+    left: 820px;
+}
+
+footer {
+    position: absolute;
+    top: 2400px;
+    width: 100%;
+    height: 100px;
+    background-color: white;
+    text-align: center;
+    padding-top: 10px;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 24px;
+}
+
+footer .text {
+    line-height: 1.5;
+    position: absolute;
+    left: 60px;
+    display: flex;
+    gap: 600px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media only screen and (max-width: 768px) {
+    .contact {
+        right: 20px;
+        top: 10px;
+        gap: 10px;
+    }
+
+    .intro, .right {
+        position: static;
+        width: 100%;
+        text-align: center;
+    }
+
+    .flavour {
+        bottom: 0;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .page2, .page3, .page4 {
+        height: auto;
+    }
+
+    footer .text {
+        flex-direction: column;
+        gap: 20px;
+        left: 20px;
+    }
+}  
+
+@media only screen and (min-width: 1200px) {
+    .intro {
+        width: 400px;
+    }
+
+    .right {
+        width: 600px;
+    }
+}  
+
+@media (max-width: 768px) {
+}
